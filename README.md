@@ -1,11 +1,23 @@
-> **CultureReset fork of [ollama/ollama](https://github.com/ollama/ollama).** Run open models locally.
->
-> - **Why it is here:** Source reference for the local model runner.
-> - **Does anything run from it:** No. NODE runs the official release, not a build of this fork.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/ollama/ollama).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[ollama/ollama](https://github.com/ollama/ollama)** (default branch `main`). Upstream describes itself as: Run open models locally.
+
+- **Why it is here:** Source reference for the local model runner.
+- **Does anything run from it:** No. NODE runs the official release, not a build of this fork.
+- **Sync state:** This copy branched from upstream commit `d63b702` (2026-11-08). Upstream `main` now has 84 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/ollama/ollama).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `66d6ce2` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+### Other CultureReset branches
+
+These branches on this copy have CultureReset-style names. They are not the default branch and were not reviewed for this README: `ai-stack-adapter-2026-11-07`.
+
+The upstream README follows unchanged.
 
 ---
 
